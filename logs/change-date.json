@@ -1,0 +1,36 @@
+[
+  {
+    "step": 1,
+    "thought": "",
+    "tool": "weather_lookup",
+    "args": {
+      "city": "Барселона",
+      "date": "2027-06-12"
+    },
+    "observation": "{\"status\": \"ok\", \"data\": {\"city\": \"Барселона\", \"date\": \"2027-06-12\", \"season\": \"summer\", \"temp_c\": 28, \"summary\": \"сонячно і тепло\", \"source\": \"mock\"}}"
+  },
+  {
+    "step": 1,
+    "thought": "Погода в Барселоні на 2027-06-12: сонячно і тепло, близько 28 °C (сезон — літо, джерело: mock).\n\nКрок виконано, інших інструментів не викликаю.",
+    "tool": null,
+    "args": null,
+    "observation": null
+  },
+  {
+    "step": 1,
+    "thought": "",
+    "tool": "weather_lookup",
+    "args": {
+      "city": "Барселона",
+      "date": "2027-09-20"
+    },
+    "observation": "{\"status\": \"ok\", \"data\": {\"city\": \"Барселона\", \"date\": \"2027-09-20\", \"season\": \"autumn\", \"temp_c\": 21, \"summary\": \"тепло, інколи дощ\", \"source\": \"mock\"}}"
+  },
+  {
+    "step": 1,
+    "thought": "Погода в Барселоні на 2027-09-20: температура близько 21 °C, тепло, інколи дощ (дані mock, сезон — осінь).",
+    "tool": null,
+    "args": null,
+    "observation": null
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "thread_id": "hitl-approve",
+  "goal": "Забронювати готель Casa Camper у Барселоні на 2027-06-12..2027-06-14 за 420 євро",
+  "plan": [
+    "booking_confirm: готель Casa Camper, Барселона, дати 2027-06-12..2027-06-14, сума 420 EUR"
+  ],
+  "results": [
+    "Крок 1: {\"status\": \"ok\", \"data\": {\"hotel\": \"Casa Camper\", \"dates\": \"2027-06-12..2027-06-14\", \"total_cost\": 420.0, \"confirmed\": true}}"
+  ],
+  "completed": true
+}

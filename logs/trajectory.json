@@ -1,0 +1,13 @@
+[
+  {
+    "step": 1,
+    "thought": "підтвердження людини",
+    "tool": "booking_confirm",
+    "args": {
+      "hotel": "Casa Camper, Барселона",
+      "dates": "2027-06-12..2027-06-14",
+      "total_cost": 420.0
+    },
+    "observation": "{\"status\": \"error\", \"error\": \"Відхилено оператором: Занадто дорого\"}"
+  }
+]

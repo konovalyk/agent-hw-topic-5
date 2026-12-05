@@ -1,0 +1,19 @@
+[
+  {
+    "step": 1,
+    "thought": "",
+    "tool": "weather_lookup",
+    "args": {
+      "city": "Барселона",
+      "date": "2027-06-12"
+    },
+    "observation": "{\"status\": \"ok\", \"data\": {\"city\": \"Барселона\", \"date\": \"2027-06-12\", \"season\": \"summer\", \"temp_c\": 28, \"summary\": \"сонячно і тепло\", \"source\": \"mock\"}}"
+  },
+  {
+    "step": 1,
+    "thought": "Погода в Барселоні на 2027-06-12: сонячно і тепло, близько 28 °C (дані з mock-джерела, сезон — літо).",
+    "tool": null,
+    "args": null,
+    "observation": null
+  }
+]
